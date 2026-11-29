@@ -6,7 +6,7 @@
     "test:types": "ngc --project tsconfig.json"
   },
   "devDependencies": {
-    "@angular/common": "^22.0.0",
+    "@angular/common": "^20.3.34",
     "@angular/compiler": "^22.0.0",
     "@angular/compiler-cli": "^22.0.0",
     "@angular/core": "^22.0.0",
