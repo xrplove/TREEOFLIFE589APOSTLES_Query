@@ -61,7 +61,7 @@ catalog:
   '@analogjs/vite-plugin-angular': ^2.7.5
   '@angular/build': ^22.3.0
   '@angular/common': ^22.3.0
-  '@angular/compiler': ^22.3.0
+  '@angular/compiler': ^20.3.28
   '@angular/compiler-cli': ^22.3.0
   '@angular/core': ^22.3.0
   '@angular/platform-browser': ^22.3.0
